@@ -267,6 +267,21 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .care p { margin: 0; color: var(--muted); font-size: .97rem; }
 
 /* ---------- Planner ---------- */
+/* Quick booking by phone or email, above the planner */
+#plan .split-head { margin-bottom: 30px; }
+.quick-book { display: flex; align-items: center; justify-content: space-between; gap: 18px 32px; flex-wrap: wrap; padding: 22px 26px; border-radius: 24px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .14); }
+.qb-text { flex: 1 1 300px; }
+.qb-text p { margin: 0; color: var(--muted-light); }
+.qb-text .qb-title { font-family: var(--serif); font-size: 1.7rem; line-height: 1.15; color: #fff; margin-bottom: 4px; }
+.qb-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.qb-actions .btn svg { width: 18px; height: 18px; flex: none; }
+.qb-or { display: flex; align-items: center; gap: 16px; margin: 30px 0 26px; font-size: .8rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--aqua); }
+.qb-or::before, .qb-or::after { content: ""; flex: 1; height: 1px; background: rgba(255, 255, 255, .16); }
+@media (max-width: 680px) {
+  .quick-book { padding: 20px; }
+  .qb-actions { width: 100%; }
+  .qb-actions .btn { flex: 1 1 100%; }
+}
 .planner { display: grid; grid-template-columns: 1.35fr 1fr; gap: 28px; align-items: start; }
 .plan-form { background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .1); border-radius: 28px; padding: clamp(20px, 3vw, 34px); }
 .plan-group { border: 0; padding: 0; margin: 0 0 30px; min-width: 0; }
